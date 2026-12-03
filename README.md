@@ -42,7 +42,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-(macOS/Linux: `source .venv/bin/activate`.) The app opens at http://localhost:8501 and needs internet access (Yahoo Finance, ECB, FRED).
+(macOS/Linux: `source .venv/bin/activate`.) The app needs internet access (Yahoo Finance, ECB, FRED).
 
 ## Design rationale
 
