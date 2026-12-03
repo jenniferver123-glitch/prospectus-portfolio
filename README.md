@@ -44,13 +44,6 @@ streamlit run app.py
 
 (macOS/Linux: `source .venv/bin/activate`.) The app opens at http://localhost:8501 and needs internet access (Yahoo Finance, ECB, FRED).
 
-## Deploy on Streamlit Community Cloud
-
-1. Push this folder to a **public** GitHub repository (`app.py`, `portfolio.py`, `requirements.txt`, `.streamlit/config.toml`, `README.md`).
-2. Go to https://share.streamlit.io, sign in with GitHub, **Create app → Deploy a public app from GitHub**.
-3. Repository: this repo · Branch: `main` · Main file: `app.py` → **Deploy**.
-4. Copy the app URL into this README, the prospectus and the notebook.
-
 ## Design rationale
 
 **Two files, two jobs.** `portfolio.py` holds the strategy definition (tickers, weights, benchmark, client targets) and every calculation; `app.py` only handles inputs and charts. To change the strategy you edit the top of `portfolio.py` only. The assignment asks that the app stays consistent with the notebook, so the notebook and `portfolio.py` must use the same functions.
@@ -85,4 +78,4 @@ University project, not investment advice. Past performance does not guarantee f
 
 ## Use of generative AI
 
-The app was written with the help of an AI coding assistant (Claude). The group reviewed the code, checked that the default output matches the notebook, and tested the inputs.
+The app was written with the help of an AI coding assistant (Claude). The code was reviewed, the default output was checked against the notebook to ensure consistency, and the app inputs were tested.
