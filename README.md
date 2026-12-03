@@ -3,7 +3,7 @@
 A Streamlit app for our 2270 Financial Modeling group assignment (Master's in Finance, Nova SBE).
 It backtests a 40/60 income portfolio for a Portuguese pension fund, with all returns measured in euros, and lets the user change the main assumptions.
 
-* **Live app:** _[https://your-app.streamlit.app]_
+* **Live app:** https://prospectus-portfolio-novasbe-algroup.streamlit.app/
 * **Group AL:** Adalberto Bellantone, Devan Ameetkumar, Jorge Sequeira, Jénifer Veríssimo, Maria Constança Leitão, Maria Inês Leitão
 
 ## The strategy
